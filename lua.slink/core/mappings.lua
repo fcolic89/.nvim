@@ -11,8 +11,6 @@ keymap("n", "<C-f>", "<Esc>", opts)
 
 keymap("n", "<leader>cc", ":bd<CR>", opts)
 keymap("n", "<leader><leader>", "<C-^>", opts)
-keymap("n", "-", ":tabprev<CR>", opts)
-keymap("n", "=", ":tabnext<CR>", opts)
 
 keymap("n", "<C-h>", "<C-w>h", opts)
 keymap("n", "<C-j>", "<C-w>j", opts)

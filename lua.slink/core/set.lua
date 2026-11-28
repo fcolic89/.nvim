@@ -21,6 +21,8 @@ vim.opt.wrap = false
 vim.opt.autoread = true
 vim.opt.cmdheight = 0
 vim.opt.termguicolors = true
+vim.opt.spell = true
+vim.opt.spelllang = 'en_us'
 
 vim.diagnostic.config({
   virtual_lines = {

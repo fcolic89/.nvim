@@ -13,7 +13,5 @@ require('mini.comment').setup {
   }
 }
 require('mini.pairs').setup {}
-require('mini.files').setup {}
+-- require('mini.files').setup {}
 -- require('mini.completion').setup {}
-
-vim.keymap.set('n', "<leader>e", open_current_buffer, { silent = true })
